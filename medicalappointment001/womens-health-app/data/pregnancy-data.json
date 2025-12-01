@@ -1,0 +1,76 @@
+{
+  "pregnancy": [
+    {
+      "month": 1,
+      "motherChanges": "You may experience fatigue and morning sickness as your body adjusts to pregnancy.",
+      "babyDevelopment": "The embryo is developing rapidly, and major organs are beginning to form.",
+      "foodsToEat": ["Fruits", "Vegetables", "Whole grains", "Lean proteins"],
+      "foodsToAvoid": ["Alcohol", "Caffeine", "Raw fish", "Unpasteurized dairy"],
+      "gentleExercises": ["Walking", "Prenatal yoga", "Stretching"]
+    },
+    {
+      "month": 2,
+      "motherChanges": "You might notice changes in your breasts and increased urination.",
+      "babyDevelopment": "The baby's heart is now beating, and facial features are starting to develop.",
+      "foodsToEat": ["Nuts", "Seeds", "Dairy products", "Legumes"],
+      "foodsToAvoid": ["Processed foods", "High-mercury fish", "Soft cheeses"],
+      "gentleExercises": ["Swimming", "Light aerobics", "Pelvic floor exercises"]
+    },
+    {
+      "month": 3,
+      "motherChanges": "Morning sickness may start to decrease, and you may feel more energetic.",
+      "babyDevelopment": "The baby is now about the size of a peach and is starting to move.",
+      "foodsToEat": ["Avocado", "Berries", "Oatmeal", "Eggs"],
+      "foodsToAvoid": ["Raw meat", "Certain herbal teas", "Excessive sugar"],
+      "gentleExercises": ["Walking", "Yoga", "Tai Chi"]
+    },
+    {
+      "month": 4,
+      "motherChanges": "You may start to show a baby bump as your uterus expands.",
+      "babyDevelopment": "The baby's bones are hardening, and they can now make facial expressions.",
+      "foodsToEat": ["Leafy greens", "Fish (low mercury)", "Whole grains"],
+      "foodsToAvoid": ["High-sodium foods", "Caffeine", "Alcohol"],
+      "gentleExercises": ["Walking", "Pilates", "Gentle stretching"]
+    },
+    {
+      "month": 5,
+      "motherChanges": "You might experience cravings and mood swings.",
+      "babyDevelopment": "The baby is growing rapidly and may start to kick.",
+      "foodsToEat": ["Lean meats", "Fruits", "Vegetables", "Dairy"],
+      "foodsToAvoid": ["Unwashed produce", "High-sugar snacks"],
+      "gentleExercises": ["Swimming", "Walking", "Prenatal yoga"]
+    },
+    {
+      "month": 6,
+      "motherChanges": "You may feel more tired as your body works harder to support the baby.",
+      "babyDevelopment": "The baby's skin is becoming less transparent and is developing fat.",
+      "foodsToEat": ["Whole grains", "Nuts", "Fruits", "Vegetables"],
+      "foodsToAvoid": ["Processed foods", "Excessive caffeine"],
+      "gentleExercises": ["Walking", "Yoga", "Stretching"]
+    },
+    {
+      "month": 7,
+      "motherChanges": "You might experience back pain and swelling in your feet.",
+      "babyDevelopment": "The baby is now able to hear sounds and may respond to them.",
+      "foodsToEat": ["Lean proteins", "Dairy", "Fruits", "Vegetables"],
+      "foodsToAvoid": ["High-sugar foods", "Excessive salt"],
+      "gentleExercises": ["Walking", "Gentle yoga", "Swimming"]
+    },
+    {
+      "month": 8,
+      "motherChanges": "You may feel more uncomfortable as the baby grows larger.",
+      "babyDevelopment": "The baby's lungs are maturing, and they are gaining weight.",
+      "foodsToEat": ["Healthy fats", "Whole grains", "Fruits", "Vegetables"],
+      "foodsToAvoid": ["Caffeine", "Alcohol", "High-sodium foods"],
+      "gentleExercises": ["Walking", "Stretching", "Prenatal yoga"]
+    },
+    {
+      "month": 9,
+      "motherChanges": "You may feel anxious as you prepare for labor and delivery.",
+      "babyDevelopment": "The baby is ready for birth and is positioned for delivery.",
+      "foodsToEat": ["Light meals", "Hydrating foods", "Fruits", "Vegetables"],
+      "foodsToAvoid": ["Heavy meals", "Processed snacks"],
+      "gentleExercises": ["Walking", "Breathing exercises", "Pelvic tilts"]
+    }
+  ]
+}

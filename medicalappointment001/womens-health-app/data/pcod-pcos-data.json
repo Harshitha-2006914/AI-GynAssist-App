@@ -1,0 +1,40 @@
+{
+  "pcod": {
+    "definition": "PCOD (Polycystic Ovarian Disease) is a condition where the ovaries produce many immature eggs, leading to hormonal imbalances. PCOS (Polycystic Ovarian Syndrome) is a more severe form of PCOD that can cause various health issues.",
+    "symptoms": [
+      "Irregular periods",
+      "Weight gain",
+      "Excessive hair growth (hirsutism)",
+      "Acne and oily skin",
+      "Thinning hair",
+      "Fatigue"
+    ],
+    "causes": [
+      "Hormonal imbalances",
+      "Genetics",
+      "Insulin resistance",
+      "Inflammation"
+    ],
+    "diet": {
+      "recommendations": [
+        "Eat a balanced diet rich in whole foods.",
+        "Include plenty of fruits, vegetables, and whole grains.",
+        "Opt for lean proteins like chicken, fish, and legumes.",
+        "Incorporate healthy fats from sources like avocados and nuts."
+      ],
+      "foods_to_avoid": [
+        "Sugary foods and beverages",
+        "Refined carbohydrates (white bread, pastries)",
+        "Processed foods high in trans fats",
+        "Excessive dairy products"
+      ]
+    },
+    "daily_habits": [
+      "Regular physical activity (at least 30 minutes a day)",
+      "Maintain a healthy weight",
+      "Manage stress through mindfulness or yoga",
+      "Stay hydrated"
+    ],
+    "when_to_see_a_doctor": "If you experience severe symptoms, irregular periods, or have concerns about your reproductive health, consult a gynecologist."
+  }
+}
