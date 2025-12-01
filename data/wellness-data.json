@@ -1,0 +1,31 @@
+{
+  "suggestions": {
+    "pregnant": {
+      "trimester1": {
+        "foodsToEat": ["Fruits", "Vegetables", "Whole grains", "Lean proteins", "Dairy"],
+        "foodsToAvoid": ["Raw fish", "Unpasteurized dairy", "Processed meats"],
+        "exercises": ["Walking", "Prenatal yoga", "Swimming"]
+      },
+      "trimester2": {
+        "foodsToEat": ["Nuts", "Seeds", "Legumes", "Fish (low in mercury)", "Whole grains"],
+        "foodsToAvoid": ["High-sugar snacks", "Caffeine", "Alcohol"],
+        "exercises": ["Walking", "Pilates", "Light strength training"]
+      },
+      "trimester3": {
+        "foodsToEat": ["Lean meats", "Fruits", "Vegetables", "Whole grains", "Healthy fats"],
+        "foodsToAvoid": ["Excessive salt", "Sugary drinks", "High-fat foods"],
+        "exercises": ["Walking", "Gentle stretching", "Prenatal yoga"]
+      }
+    },
+    "pcod_pcos": {
+      "foodsToEat": ["Whole grains", "Fruits", "Vegetables", "Lean proteins", "Healthy fats"],
+      "foodsToAvoid": ["Refined carbs", "Sugary foods", "Processed snacks"],
+      "exercises": ["Cardio workouts", "Strength training", "Yoga"]
+    },
+    "normal_cycle": {
+      "foodsToEat": ["Balanced diet with all food groups", "Hydration"],
+      "foodsToAvoid": ["Excessive caffeine", "High-sugar foods"],
+      "exercises": ["Regular aerobic exercise", "Strength training", "Flexibility exercises"]
+    }
+  }
+}

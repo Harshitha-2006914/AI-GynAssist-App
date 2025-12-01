@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/period-tracker.css">
+    <title>Period Tracker</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Period Tracker</h1>
+        <form id="period-form">
+            <label for="last-period">Enter your last period date:</label>
+            <input type="date" id="last-period" required>
+            <button type="submit">Calculate</button>
+        </form>
+        <div id="results" class="hidden">
+            <h2>Estimated Next Period:</h2>
+            <p id="next-period"></p>
+            <h2>Approximate Ovulation Window:</h2>
+            <p id="ovulation-window"></p>
+        </div>
+    </div>
+    <script src="../js/storage.js"></script>
+    <script src="../js/period-tracker.js"></script>
+</body>
+</html>
